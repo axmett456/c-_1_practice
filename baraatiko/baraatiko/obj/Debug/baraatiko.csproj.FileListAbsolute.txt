@@ -1,0 +1,11 @@
+C:\Users\Ahmed\Music\baraatiko\baraatiko\bin\Debug\baraatiko.exe.config
+C:\Users\Ahmed\Music\baraatiko\baraatiko\bin\Debug\baraatiko.exe
+C:\Users\Ahmed\Music\baraatiko\baraatiko\bin\Debug\baraatiko.pdb
+C:\Users\Ahmed\Music\baraatiko\baraatiko\obj\Debug\baraatiko.csproj.AssemblyReference.cache
+C:\Users\Ahmed\Music\baraatiko\baraatiko\obj\Debug\baraatiko.Form1.resources
+C:\Users\Ahmed\Music\baraatiko\baraatiko\obj\Debug\baraatiko.Properties.Resources.resources
+C:\Users\Ahmed\Music\baraatiko\baraatiko\obj\Debug\baraatiko.csproj.GenerateResource.cache
+C:\Users\Ahmed\Music\baraatiko\baraatiko\obj\Debug\baraatiko.csproj.CoreCompileInputs.cache
+C:\Users\Ahmed\Music\baraatiko\baraatiko\obj\Debug\baraatiko.exe
+C:\Users\Ahmed\Music\baraatiko\baraatiko\obj\Debug\baraatiko.pdb
+C:\Users\Ahmed\Music\baraatiko\baraatiko\obj\Debug\baraatiko.exe.config
