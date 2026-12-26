@@ -1,0 +1,11 @@
+C:\Users\Ahmed\Music\ahmedMoha\ahmedMoha\bin\Debug\ahmedMoha.exe.config
+C:\Users\Ahmed\Music\ahmedMoha\ahmedMoha\bin\Debug\ahmedMoha.exe
+C:\Users\Ahmed\Music\ahmedMoha\ahmedMoha\bin\Debug\ahmedMoha.pdb
+C:\Users\Ahmed\Music\ahmedMoha\ahmedMoha\obj\Debug\ahmedMoha.csproj.AssemblyReference.cache
+C:\Users\Ahmed\Music\ahmedMoha\ahmedMoha\obj\Debug\ahmedMoha.Form1.resources
+C:\Users\Ahmed\Music\ahmedMoha\ahmedMoha\obj\Debug\ahmedMoha.Properties.Resources.resources
+C:\Users\Ahmed\Music\ahmedMoha\ahmedMoha\obj\Debug\ahmedMoha.csproj.GenerateResource.cache
+C:\Users\Ahmed\Music\ahmedMoha\ahmedMoha\obj\Debug\ahmedMoha.csproj.CoreCompileInputs.cache
+C:\Users\Ahmed\Music\ahmedMoha\ahmedMoha\obj\Debug\ahmedMoha.exe
+C:\Users\Ahmed\Music\ahmedMoha\ahmedMoha\obj\Debug\ahmedMoha.pdb
+C:\Users\Ahmed\Music\ahmedMoha\ahmedMoha\obj\Debug\ahmedMoha.exe.config
